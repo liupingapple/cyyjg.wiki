@@ -1,4 +1,1 @@
-# Welcome to the wiki page home of 东莞市彩源有机硅材料有限公司!
-
-## 业务流程分析
-接订单－》产生生产单（只关于用料和改产品的生产注意事项描述）－》仓库发料料－》 生产成品、半成品入仓或者直接发货－》产生应收（同时打印送货单等）
+ Welcome to the wiki page home of cyyjg
